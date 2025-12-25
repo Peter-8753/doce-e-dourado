@@ -1,0 +1,11 @@
+body {
+  background-color: #f7f3ee;
+  scroll-behavior: smooth;
+  padding-top: 70px; /* fallback */
+}
+
+@media (max-width: 991px) {
+  body {
+    padding-top: 100px;
+  }
+}
